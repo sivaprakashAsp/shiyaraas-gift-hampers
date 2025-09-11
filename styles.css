@@ -573,7 +573,7 @@ body {
     .hero {
         flex-direction: column;
         text-align: center;
-        padding: 100px 5% 60px;
+        padding: 180px 5% 60px;
     }
     
     .hero-content {
